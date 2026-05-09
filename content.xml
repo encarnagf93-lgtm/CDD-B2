@@ -1,0 +1,1307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260509155243WR1QPQ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260509155243MQDI7W</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Producto final curso COMPETENCIA DIGITAL DOCENTE nivel B2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>SdA &quot;Nos vamos de compras&quot;.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Encarnación Mª Guerrero Florido</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>A lo largo de esta presentación desarrollo mi producto final para el curso de competencia digital docente nivel B2, en el que inserto la mayor parte de las actividades que han conformado las tareas de los diferentes módulos del mismo y que están enmarcadas dentro de la situación de aprendizaje elegida, que es &quot;Nos vamos de compras&quot; y cuyos destinatarios son los alumnos y alumnas de 4º de Educación Primaria. 
+A lo largo de este eXeLearning podemos encontrar: 
+- Una pequeña guía didáctica, en la que he relacionado las tareas con los criterios de evaluación (Orden 30 de mayo de 2023). 
+- Presentación y descripción del proyecto. 
+- Protección de datos personales y garantías de derechos digitales, donde se recoge un folleto informativo realizado en Canva sobre ciberseguridad. 
+- Descripción del producto final. 
+- Curación de contenidos, tanto del profesorado, como del alumnado, con dos enlaces que te llevan directamente hasta la información. 
+- Línea temporal de la SdA. 
+Criterios de evaluación asociados a las actividades. 
+- Instrumentos de evaluación seleccionados. 
+- Una última página de créditos, que recoge la misma información que encontramos en los metadatos. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non derived work - non commercial 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-nd/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778329255710</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>opendyslexic</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1778329928260-ut04v1e1f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778329928260-ut04v1e1f</odePageId>
+      <odeBlockId>block-1778329940926-s6ita5piv</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778329928260-ut04v1e1f</odePageId>
+          <odeBlockId>block-1778329940926-s6ita5piv</odeBlockId>
+          <odeIdeviceId>idevice-1778329940925-0dsgmzcl7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/portada.png" width="1376" height="768" alt="Portada SdA" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778329940925-0dsgmzcl7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/portada.png\" width=\"1376\" height=\"768\" alt=\"Portada SdA\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55u-zr7hw73lj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55u-zr7hw73lj</odePageId>
+      <odeBlockId>block-1778322733243-k8dno4vhd</odeBlockId>
+      <blockName>Guía didáctica SdA &quot;Nos vamos de compras&quot;.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55u-zr7hw73lj</odePageId>
+          <odeBlockId>block-1778322733243-k8dno4vhd</odeBlockId>
+          <odeIdeviceId>idevice-1778322733242-134i1x8t3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.036%; height: 2603.77px;">
+<tbody>
+<tr style="height: 38.7969px;">
+<td style="width: 49.9993%; text-align: center; height: 38.7969px;"><strong>TAREAS </strong></td>
+<td style="width: 49.9993%; text-align: center; height: 38.7969px;"><strong>CRITERIOS DE EVALUACIÓN </strong></td>
+</tr>
+<tr style="height: 255.375px;">
+<td style="text-align: center; height: 255.375px; width: 49.9993%;">
+<p><strong title=""><a href="https://view.genially.com/61fc09528750550018f2745c" target="_blank" rel="noopener">Trivial recordamos las monedas y billetes.</a></strong></p>
+<p><strong title=""></strong><br /></p>
+<p><strong title=""></strong></p>
+<p><strong title=""></strong><a href="https://view.genially.com/5ffc28e236185d5bd50d0041" target="_blank" rel="noopener"><strong title="">BOOM Matemático. Las monedas</strong></a><br /></p>
+</td>
+<td style="width: 49.9993%; height: 255.375px; text-align: justify;">
+<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />7.1.b. </strong>Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9993%; text-align: center;"><strong title=""><br /></strong></td>
+<td style="width: 49.9993%; text-align: justify;"><br /></td>
+</tr>
+<tr style="height: 296.969px;">
+<td style="width: 49.9993%; text-align: center; height: 296.969px;">
+<p><strong>Vídeo YouTube. </strong></p>
+<p><strong><a href="https://www.youtube.com/watch?v=VzBJ_FV6eoI" target="_blank" title="" rel="noopener">LA HISTORIA DEL DINERO. Datos interesantes que no conocías. </a></strong></p>
+</td>
+<td style="width: 49.9993%; height: 296.969px; text-align: justify;"><strong>6.1.b.</strong> Reconocer el lenguaje matemático sencillo e identificar y comprender mensajes presentes en la vida cotidiana en diferentes formatos, adquiriendo vocabulario específico básico, utilizando dicho lenguaje para expresar ideas mate-<br />máticas elementales de forma oral y escrita.<br /><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</td>
+</tr>
+<tr>
+<td style="width: 49.9993%; text-align: center;">
+<p><strong><br /></strong></p>
+</td>
+<td style="width: 49.9993%; text-align: justify;"><strong><br /></strong></td>
+</tr>
+<tr style="height: 239.375px;">
+<td style="width: 49.9993%; text-align: center; height: 239.375px;">
+<p><strong>Trabajo manipulativo con monedas y billetes.</strong></p>
+</td>
+<td style="width: 49.9993%; text-align: justify; height: 239.375px;"><strong>2.2.b. </strong>Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.<strong><br />6.2.b. </strong>Analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal y gráfico a través de medios tradicionales o digitales.</td>
+</tr>
+<tr>
+<td style="width: 49.9993%; text-align: center;">
+<p><strong><br /></strong></p>
+</td>
+<td style="width: 49.9993%; text-align: justify;"><strong><br /></strong></td>
+</tr>
+<tr style="height: 648.938px;">
+<td style="width: 49.9993%; height: 648.938px;">
+<p style="text-align: justify;">Trabajamos con <strong>folletos de supermercado</strong>:</p>
+<ul style="text-align: justify;">
+<li>Elegir diferentes productos que puede comprar con X dinero.</li>
+<li>Seleccionar 2, 3, 5 y 10 productos y calcular cuál es el precio total de cada una de esas compras (sumas).</li>
+<li>Problemas sencillos en los que hay que calcular el valor total de X Kg de varios productos, así como el total de varios kg de productos diferentes.</li>
+</ul>
+</td>
+<td style="width: 49.9993%; text-align: justify; height: 648.938px;">
+<p><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>
+<p><strong>2.1.b. </strong>Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.</p>
+<p><strong>2.2.b. </strong>Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.</p>
+<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />5.2.b.</strong> Identificar e interpretar situaciones en contextos diversos, reconociendo las conexiones entre las matemáticas y la vida cotidiana, interpretando la información gráfica de diferentes medios y su interrelación con situaciones contextuales.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9993%;">
+<p style="text-align: justify;"><br /></p>
+</td>
+<td style="width: 49.9993%; text-align: justify;">
+<p><strong><br /></strong></p>
+</td>
+</tr>
+<tr style="height: 440.953px;">
+<td style="width: 49.9993%; height: 440.953px;">
+<p><strong>Mercadillo en clase:<br /></strong>Usando los folletos trabajados con anterioridad, recortamos productos del mismo y estos son presentados (de uno en uno), diciendo su precio y seleccionando, como mínimo, dos combinaciones de monedas y billetes diferentes para su pago.<strong><br />- </strong>Compra de varios productos (practicamos la suma de cantidades enteras y decimales).<strong><br />- </strong>Trabajamos “las vueltas”. El “comprador” de la pareja elige uno /varios objetos del mercadillo de clase y paga al “vendedor” con una cantidad superior esperando su cambio (intercambian roles tras cada compra).</p>
+</td>
+<td style="width: 49.9993%; text-align: justify; height: 440.953px;"><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.<strong><br />5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />8.1.b. </strong>Participar y colaborar activa y respetuosamente en el trabajo en equipo, comunicándose adecuadamente, respetando la diversidad del grupo y estableciendo relaciones saludables basadas en la igualdad y la resolución pacífica de conflictos, afianzando la autoconfianza para participar en situaciones de convivencia coeducativa.</td>
+</tr>
+<tr>
+<td style="width: 49.9993%;">
+<p><strong><br /></strong></p>
+</td>
+<td style="width: 49.9993%; text-align: justify;"><strong><br /></strong></td>
+</tr>
+<tr style="height: 53.7969px;">
+<td style="height: 53.7969px; width: 49.9993%;">
+<p style="text-align: center;"><a href="https://www.liveworksheets.com/worksheet/es/matematicas/947176#google_vignette" target="_blank" rel="noopener"><strong title="">El dinero 4 de Primaria (act. autocorregible).</strong></a></p>
+<br />
+<p style="text-align: center;"><a href="https://view.genially.com/6388b15feab99900180460bb" target="_blank" rel="noopener"><span style="font-weight: bolder; font-size: 19.2px;" title="">Nos vamos de compras. </span></a></p>
+<br /></td>
+<td style="width: 49.9993%; text-align: justify; height: 53.7969px;"><strong>1.1.b. </strong>Reconocer e interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.<strong><br />7.2.b. </strong>Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</td>
+</tr>
+<tr>
+<td style="width: 49.9993%;">
+<p><span style="font-weight: bolder; font-size: 19.2px;" title=""><br /></span></p>
+</td>
+<td style="width: 49.9993%; text-align: justify;"><strong><br /></strong></td>
+</tr>
+<tr style="height: 53.7969px;">
+<td style="width: 49.9993%; height: 53.7969px;">
+<p>Producto final:<strong><br />¡Nos vamos de compras!.<br /></strong>Nuestra clase se convierte en nuestro municipio en miniatura, siendo el alumnado el encargado de representar e interpretar el plano de nuestra localidad y orientarse espacialmente para poder llegar al comercio y/o comercios en los que quiere realizar sus compras, poniendo en práctica los saberes trabajados a lo largo de esta SdA en las diferentes áreas implicadas en la misma. </p>
+</td>
+<td style="width: 49.9993%; text-align: justify; height: 53.7969px;"><strong>2.1.b. </strong>Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.<strong><br />5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />7.1.b. </strong>Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.<strong><br />7.2.b. E</strong>xpresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.<strong><br />8.2.b. </strong>Participar en el reparto de tareas, asumiendo y respetando las responsabilidades individuales asignadas y empleando estrategias sencillas de trabajo en equipo dirigidas a la consecución de objetivos compartidos, desarrollando destrezas de escucha activa y una comunicación efectiva.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778322733242-134i1x8t3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.036%; height: 2603.77px;\">\n<tbody>\n<tr style=\"height: 38.7969px;\">\n<td style=\"width: 49.9993%; text-align: center; height: 38.7969px;\"><strong>TAREAS </strong></td>\n<td style=\"width: 49.9993%; text-align: center; height: 38.7969px;\"><strong>CRITERIOS DE EVALUACIÓN </strong></td>\n</tr>\n<tr style=\"height: 255.375px;\">\n<td style=\"text-align: center; height: 255.375px; width: 49.9993%;\">\n<p><strong title=\"\"><a href=\"https://view.genially.com/61fc09528750550018f2745c\" target=\"_blank\" rel=\"noopener\">Trivial recordamos las monedas y billetes.</a></strong></p>\n<p><strong title=\"\"></strong><br /></p>\n<p><strong title=\"\"></strong></p>\n<p><strong title=\"\"></strong><a href=\"https://view.genially.com/5ffc28e236185d5bd50d0041\" target=\"_blank\" rel=\"noopener\"><strong title=\"\">BOOM Matemático. Las monedas</strong></a><br /></p>\n</td>\n<td style=\"width: 49.9993%; height: 255.375px; text-align: justify;\">\n<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />7.1.b. </strong>Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.</p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.9993%; text-align: center;\"><strong title=\"\"><br /></strong></td>\n<td style=\"width: 49.9993%; text-align: justify;\"><br /></td>\n</tr>\n<tr style=\"height: 296.969px;\">\n<td style=\"width: 49.9993%; text-align: center; height: 296.969px;\">\n<p><strong>Vídeo YouTube. </strong></p>\n<p><strong><a href=\"https://www.youtube.com/watch?v=VzBJ_FV6eoI\" target=\"_blank\" title=\"\" rel=\"noopener\">LA HISTORIA DEL DINERO. Datos interesantes que no conocías. </a></strong></p>\n</td>\n<td style=\"width: 49.9993%; height: 296.969px; text-align: justify;\"><strong>6.1.b.</strong> Reconocer el lenguaje matemático sencillo e identificar y comprender mensajes presentes en la vida cotidiana en diferentes formatos, adquiriendo vocabulario específico básico, utilizando dicho lenguaje para expresar ideas mate-<br />máticas elementales de forma oral y escrita.<br /><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9993%; text-align: center;\">\n<p><strong><br /></strong></p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify;\"><strong><br /></strong></td>\n</tr>\n<tr style=\"height: 239.375px;\">\n<td style=\"width: 49.9993%; text-align: center; height: 239.375px;\">\n<p><strong>Trabajo manipulativo con monedas y billetes.</strong></p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify; height: 239.375px;\"><strong>2.2.b. </strong>Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.<strong><br />6.2.b. </strong>Analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal y gráfico a través de medios tradicionales o digitales.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9993%; text-align: center;\">\n<p><strong><br /></strong></p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify;\"><strong><br /></strong></td>\n</tr>\n<tr style=\"height: 648.938px;\">\n<td style=\"width: 49.9993%; height: 648.938px;\">\n<p style=\"text-align: justify;\">Trabajamos con <strong>folletos de supermercado</strong>:</p>\n<ul style=\"text-align: justify;\">\n<li>Elegir diferentes productos que puede comprar con X dinero.</li>\n<li>Seleccionar 2, 3, 5 y 10 productos y calcular cuál es el precio total de cada una de esas compras (sumas).</li>\n<li>Problemas sencillos en los que hay que calcular el valor total de X Kg de varios productos, así como el total de varios kg de productos diferentes.</li>\n</ul>\n</td>\n<td style=\"width: 49.9993%; text-align: justify; height: 648.938px;\">\n<p><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>\n<p><strong>2.1.b. </strong>Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.</p>\n<p><strong>2.2.b. </strong>Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.</p>\n<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />5.2.b.</strong> Identificar e interpretar situaciones en contextos diversos, reconociendo las conexiones entre las matemáticas y la vida cotidiana, interpretando la información gráfica de diferentes medios y su interrelación con situaciones contextuales.</p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.9993%;\">\n<p style=\"text-align: justify;\"><br /></p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify;\">\n<p><strong><br /></strong></p>\n</td>\n</tr>\n<tr style=\"height: 440.953px;\">\n<td style=\"width: 49.9993%; height: 440.953px;\">\n<p><strong>Mercadillo en clase:<br /></strong>Usando los folletos trabajados con anterioridad, recortamos productos del mismo y estos son presentados (de uno en uno), diciendo su precio y seleccionando, como mínimo, dos combinaciones de monedas y billetes diferentes para su pago.<strong><br />- </strong>Compra de varios productos (practicamos la suma de cantidades enteras y decimales).<strong><br />- </strong>Trabajamos “las vueltas”. El “comprador” de la pareja elige uno /varios objetos del mercadillo de clase y paga al “vendedor” con una cantidad superior esperando su cambio (intercambian roles tras cada compra).</p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify; height: 440.953px;\"><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.<strong><br />5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />8.1.b. </strong>Participar y colaborar activa y respetuosamente en el trabajo en equipo, comunicándose adecuadamente, respetando la diversidad del grupo y estableciendo relaciones saludables basadas en la igualdad y la resolución pacífica de conflictos, afianzando la autoconfianza para participar en situaciones de convivencia coeducativa.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9993%;\">\n<p><strong><br /></strong></p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify;\"><strong><br /></strong></td>\n</tr>\n<tr style=\"height: 53.7969px;\">\n<td style=\"height: 53.7969px; width: 49.9993%;\">\n<p style=\"text-align: center;\"><a href=\"https://www.liveworksheets.com/worksheet/es/matematicas/947176#google_vignette\" target=\"_blank\" rel=\"noopener\"><strong title=\"\">El dinero 4 de Primaria (act. autocorregible).</strong></a></p>\n<br />\n<p style=\"text-align: center;\"><a href=\"https://view.genially.com/6388b15feab99900180460bb\" target=\"_blank\" rel=\"noopener\"><span style=\"font-weight: bolder; font-size: 19.2px;\" title=\"\">Nos vamos de compras. </span></a></p>\n<br /></td>\n<td style=\"width: 49.9993%; text-align: justify; height: 53.7969px;\"><strong>1.1.b. </strong>Reconocer e interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.<strong><br />7.2.b. </strong>Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9993%;\">\n<p><span style=\"font-weight: bolder; font-size: 19.2px;\" title=\"\"><br /></span></p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify;\"><strong><br /></strong></td>\n</tr>\n<tr style=\"height: 53.7969px;\">\n<td style=\"width: 49.9993%; height: 53.7969px;\">\n<p>Producto final:<strong><br />¡Nos vamos de compras!.<br /></strong>Nuestra clase se convierte en nuestro municipio en miniatura, siendo el alumnado el encargado de representar e interpretar el plano de nuestra localidad y orientarse espacialmente para poder llegar al comercio y/o comercios en los que quiere realizar sus compras, poniendo en práctica los saberes trabajados a lo largo de esta SdA en las diferentes áreas implicadas en la misma. </p>\n</td>\n<td style=\"width: 49.9993%; text-align: justify; height: 53.7969px;\"><strong>2.1.b. </strong>Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.<strong><br />5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<strong><br />7.1.b. </strong>Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.<strong><br />7.2.b. E</strong>xpresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.<strong><br />8.2.b. </strong>Participar en el reparto de tareas, asumiendo y respetando las responsabilidades individuales asignadas y empleando estrategias sencillas de trabajo en equipo dirigidas a la consecución de objetivos compartidos, desarrollando destrezas de escucha activa y una comunicación efectiva.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55r-5ao04styx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto (Tarea 2.1)</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto (Tarea 2.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto (Tarea 2.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto (Tarea 2.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55r-5ao04styx</odePageId>
+      <odeBlockId>block-1778269653902-pegka4nwc</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55r-5ao04styx</odePageId>
+          <odeBlockId>block-1778269653902-pegka4nwc</odeBlockId>
+          <odeIdeviceId>idevice-1778269653902-rsbj7r6xa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Título de mi proyecto: <strong>“Nos vamos de compras”.</strong></li>
+<li>Centro de interés o temática: el manejo del dinero.</li>
+<li>Nivel al que va dirigido: 4º de Educación Primaria.</li>
+<li>Temporalización aproximada: 15 días lectivos.</li>
+<li>Materia o materias implicadas:
+<ul>
+<li>Matemáticas (educación financiera y operaciones aritméticas básicas).</li>
+<li>Lengua castellana y literatura (expresión y comprensión oral y escrita y, búsqueda y selección de información).</li>
+<li>Conocimiento del medio (conocimiento del entorno y sectores económicos [primario, secundario y terciario].</li>
+<li>Educación artística.</li>
+</ul>
+</li>
+<li>Idioma: español.</li>
+<li>Descripción general de lo que se pretende que el alumnado aprenda o trabaje.<br />Teniendo en cuenta que el conocimiento y manejo del dinero es un saber básico que nuestro alumnado debe afianzar por su uso cotidiano en su día a día y que como maestra especialista en pedagogía terapéutica observo que es un concepto que al alumnado en general y de manera específica, al alumnado con necesidades específicas de apoyo educativo al que atiendo, le cuesta interiorizar y afianzar para darle un manejo eficiente, he considerado realizar mi proyecto basándome en el mismo.<br />Así, a lo largo de este proyecto detallo cómo programaría yo este contenido para que mi alumnado conozca y afiance el sistema monetario de nuestro país y sea capaz de operar con él (realizar operaciones aritméticas básicas con el dinero para saber cuál es el valor total de varios productos, dar el cambio, comprobar si tiene suficiente dinero para comprar un producto, etc.).<br />Para ello, trabajaremos en clase el conocimiento, afianzamiento y manejo de las monedas y billetes, así como el conocimiento de los diferentes sectores económicos a los que pertenecen cada uno de los productos que compramos.<br />Además, teniendo en cuenta que nuestra tarea final va a consistir en recrear nuestro municipio para que cada alumno/a decida dónde ir a comprar su producto seleccionado, deberemos también trabajar previamente el conocimiento de nuestro entorno, el plano, la educación vial, así como la realización de búsqueda de información y selección de aquella que sea veraz, la expresión y comprensión oral y escrita de los diferentes carteles que vemos con los precios en los establecimientos, etc.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778269653902-rsbj7r6xa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Título de mi proyecto: <strong>“Nos vamos de compras”.</strong></li>\n<li>Centro de interés o temática: el manejo del dinero.</li>\n<li>Nivel al que va dirigido: 4º de Educación Primaria.</li>\n<li>Temporalización aproximada: 15 días lectivos.</li>\n<li>Materia o materias implicadas:\n<ul>\n<li>Matemáticas (educación financiera y operaciones aritméticas básicas).</li>\n<li>Lengua castellana y literatura (expresión y comprensión oral y escrita y, búsqueda y selección de información).</li>\n<li>Conocimiento del medio (conocimiento del entorno y sectores económicos [primario, secundario y terciario].</li>\n<li>Educación artística.</li>\n</ul>\n</li>\n<li>Idioma: español.</li>\n<li>Descripción general de lo que se pretende que el alumnado aprenda o trabaje.<br />Teniendo en cuenta que el conocimiento y manejo del dinero es un saber básico que nuestro alumnado debe afianzar por su uso cotidiano en su día a día y que como maestra especialista en pedagogía terapéutica observo que es un concepto que al alumnado en general y de manera específica, al alumnado con necesidades específicas de apoyo educativo al que atiendo, le cuesta interiorizar y afianzar para darle un manejo eficiente, he considerado realizar mi proyecto basándome en el mismo.<br />Así, a lo largo de este proyecto detallo cómo programaría yo este contenido para que mi alumnado conozca y afiance el sistema monetario de nuestro país y sea capaz de operar con él (realizar operaciones aritméticas básicas con el dinero para saber cuál es el valor total de varios productos, dar el cambio, comprobar si tiene suficiente dinero para comprar un producto, etc.).<br />Para ello, trabajaremos en clase el conocimiento, afianzamiento y manejo de las monedas y billetes, así como el conocimiento de los diferentes sectores económicos a los que pertenecen cada uno de los productos que compramos.<br />Además, teniendo en cuenta que nuestra tarea final va a consistir en recrear nuestro municipio para que cada alumno/a decida dónde ir a comprar su producto seleccionado, deberemos también trabajar previamente el conocimiento de nuestro entorno, el plano, la educación vial, así como la realización de búsqueda de información y selección de aquella que sea veraz, la expresión y comprensión oral y escrita de los diferentes carteles que vemos con los precios en los establecimientos, etc.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778330017322-ruifyzu8d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y garantías de derechos digitales (Tarea 2.3)</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales (Tarea 2.3)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778330017322-ruifyzu8d</odePageId>
+      <odeBlockId>block-1778330049544-gkjdce40s</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778330017322-ruifyzu8d</odePageId>
+          <odeBlockId>block-1778330049544-gkjdce40s</odeBlockId>
+          <odeIdeviceId>idevice-1778330049542-n93c2w8i8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Infografía de Mapas Mentales Proceso de Proyectos Simple Orgánico Multicolor.jpg" width="800" height="2000" alt="Ciberseguridad" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778330049542-n93c2w8i8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Infografía de Mapas Mentales Proceso de Proyectos Simple Orgánico Multicolor.jpg\" width=\"800\" height=\"2000\" alt=\"Ciberseguridad\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55s-j20trq5bd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final (descripción) (Tarea 4.1)</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final (descripción) (Tarea 4.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final (descripción) (Tarea 4.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Producto final (descripción) (Tarea 4.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55s-j20trq5bd</odePageId>
+      <odeBlockId>block-1778270408092-9uec5merm</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55s-j20trq5bd</odePageId>
+          <odeBlockId>block-1778270408092-9uec5merm</odeBlockId>
+          <odeIdeviceId>idevice-1778270408091-15v5ago9m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Teniendo en cuenta que la SdA que vamos a trabajar tiene como centro de interés el manejo del <strong>dinero</strong>, pero también van a trabajar de manera transversal a lo largo de la misma el <strong>conocimiento del entorno </strong>(orientación espacial, mapas/planos, etc.), entre otros aspectos, he seleccionado como herramientas digitales a usar para con mi alumnado durante el desarrollo de la misma, las siguientes:</p>
+<ul>
+<li><em>Genially</em>, para presentar contenidos al alumnado de manera gráfica y sencilla y, permitirles disponer de éstas presentaciones para recurrir a ellas cuando las necesiten.</li>
+<li><em>Edpuzzle</em>, para repasar los contenidos teóricos trabajados y poder comprobar si van adquiriéndolos y afianzando, mediante la correcta ejecución de las preguntas insertadas.<br />Teniendo en cuenta que antes de llevar a cabo la tarea final realizaremos role-playing con el alumnado simulando nuestro municipio y los diferentes comercios y practicando con el dinero, el alumnado usará Canva para recrear sencillos planos, realizar cartería cartelería, etc. <br /> <br /></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778270408091-15v5ago9m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Teniendo en cuenta que la SdA que vamos a trabajar tiene como centro de interés el manejo del <strong>dinero</strong>, pero también van a trabajar de manera transversal a lo largo de la misma el <strong>conocimiento del entorno </strong>(orientación espacial, mapas/planos, etc.), entre otros aspectos, he seleccionado como herramientas digitales a usar para con mi alumnado durante el desarrollo de la misma, las siguientes:</p>\n<ul>\n<li><em>Genially</em>, para presentar contenidos al alumnado de manera gráfica y sencilla y, permitirles disponer de éstas presentaciones para recurrir a ellas cuando las necesiten.</li>\n<li><em>Edpuzzle</em>, para repasar los contenidos teóricos trabajados y poder comprobar si van adquiriéndolos y afianzando, mediante la correcta ejecución de las preguntas insertadas.<br />Teniendo en cuenta que antes de llevar a cabo la tarea final realizaremos role-playing con el alumnado simulando nuestro municipio y los diferentes comercios y practicando con el dinero, el alumnado usará Canva para recrear sencillos planos, realizar cartería cartelería, etc. <br /> <br /></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55t-nzabwsimg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos (Tarea 5.1)</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos (Tarea 5.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos (Tarea 5.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55t-nzabwsimg</odePageId>
+      <odeBlockId>block-1778270798919-981z3j1or</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55t-nzabwsimg</odePageId>
+          <odeBlockId>block-1778270798919-981z3j1or</odeBlockId>
+          <odeIdeviceId>idevice-1778270798917-v2ud5qe7j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br />Curación de contenidos<a href="https://canva.link/64d2wwdqqru2xsy" target="_blank" title="" rel="noopener"> ALUMNADO</a></p>
+<p>Curación de contenidos <a href="https://www.symbaloo.com/shared/AAAAAb_XSOEAA41-5EPtrw==" title="">PROFESORADO</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778270798917-v2ud5qe7j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br />Curación de contenidos<a href=\"https://canva.link/64d2wwdqqru2xsy\" target=\"_blank\" title=\"\" rel=\"noopener\"> ALUMNADO</a></p>\n<p>Curación de contenidos <a href=\"https://www.symbaloo.com/shared/AAAAAb_XSOEAA41-5EPtrw==\" title=\"\">PROFESORADO</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55t-l95tk0r5n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal (Tarea 7.1)</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal (Tarea 7.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal (Tarea 7.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55t-l95tk0r5n</odePageId>
+      <odeBlockId>block-1778271066084-0gq5t04l0</odeBlockId>
+      <blockName>Secuencia temporal SdA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55t-l95tk0r5n</odePageId>
+          <odeBlockId>block-1778271066084-0gq5t04l0</odeBlockId>
+          <odeIdeviceId>idevice-1778271066083-paq5jjs0b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.canva.com/design/DAHH895MOJI/90o5Or9QMtCcXpV4HNd-UQ/view?utm_content=DAHH895MOJI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he92e805652" target="_blank" title="" rel="noopener">Línea temporal (enlace).</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778271066083-paq5jjs0b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.canva.com/design/DAHH895MOJI/90o5Or9QMtCcXpV4HNd-UQ/view?utm_content=DAHH895MOJI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he92e805652\" target=\"_blank\" title=\"\" rel=\"noopener\">Línea temporal (enlace).</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55t-3bqsu7qva</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación asociados a las actividades (Tarea 6.1)</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación asociados a las actividades (Tarea 6.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación asociados a las actividades (Tarea 6.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55t-3bqsu7qva</odePageId>
+      <odeBlockId>block-1778271482527-vsf56orir</odeBlockId>
+      <blockName>Relación entre tareas y criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55t-3bqsu7qva</odePageId>
+          <odeBlockId>block-1778271482527-vsf56orir</odeBlockId>
+          <odeIdeviceId>idevice-1778271482526-blu6bozhs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.036%; height: 2393.77px;">
+<tbody>
+<tr style="height: 95.3906px;">
+<td style="width: 27.6863%; text-align: center; height: 95.3906px;"><strong>ACTIVIDAD / TAREA</strong></td>
+<td style="width: 25.7738%; text-align: center; height: 95.3906px;"><strong>CRITERIO DE EVALUACIÓN</strong><br /><strong>(Orden 30/5/23,</strong><br /><strong>Matemáticas 4º Ed.Primaria)</strong></td>
+<td style="width: 11.0199%; text-align: center; height: 95.3906px;"><strong>AGRUPA-MIENTO</strong></td>
+<td style="width: 9.48216%; text-align: center; height: 95.3906px;"><strong>TIEMPO APROX.</strong></td>
+<td style="width: 25.9454%; text-align: center; height: 95.3906px;"><strong>HERRAMIENTA SUGERIDA PARA EL ALUMNADO</strong></td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="height: 37.7969px; width: 99.9075%;" colspan="5"><strong>Actividades de motivación/activación interactivas:</strong></td>
+</tr>
+<tr style="height: 383.359px;">
+<td style="width: 27.6863%; height: 383.359px;">
+<ul>
+<li>Trivial recordamos las monedas y billetes.</li>
+<li>BOOM Matemático. Las monedas.</li>
+</ul>
+</td>
+<td style="width: 25.7738%; height: 383.359px;"><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<br /><strong>7.1.b.</strong> Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.</td>
+<td style="width: 11.0199%; height: 383.359px;">Individual.</td>
+<td style="width: 9.48216%; height: 383.359px;">Una sesión de 30 minutos.</td>
+<td style="width: 25.9454%; height: 383.359px;">Se les repartirá a cada alumno/a un ordenador portátil de los que disponemos en el centro, se les pedirá que entren en Google Classroom con su cuenta de correo colaborativa y que realicen estas dos actividades digitales interactivas (Genially).</td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="height: 37.7969px; width: 99.9075%;" colspan="5"><strong>Actividades de desarrollo de la SdA:</strong></td>
+</tr>
+<tr style="height: 472.953px;">
+<td style="width: 27.6863%; height: 472.953px;">
+<p>Vídeo Happy Learning. La historia del dinero. Datos interesantes que no conocías: </p>
+<p><a href="https://www.youtube.com/watch?v=VzBJ_FV6eoI">https://www.youtube.com/watch?v=VzBJ_FV6eoI</a></p>
+<p></p>
+<p>Presentación del sistema monetario europeo y equivalencias entre ellos.</p>
+<p></p>
+</td>
+<td style="width: 25.7738%; height: 472.953px;">
+<p><strong>6.1.b.</strong> Reconocer el lenguaje matemático sencillo e identificar y comprender mensajes presentes en la vida cotidiana en diferentes formatos, adquiriendo vocabulario específico básico, utilizando dicho lenguaje para expresar ideas matemáticas elementales de forma oral y escrita.</p>
+<p><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</p>
+</td>
+<td style="width: 11.0199%; height: 472.953px;">Grupo clase. </td>
+<td style="width: 9.48216%; height: 472.953px;">Una sesión de una hora.</td>
+<td style="width: 25.9454%; height: 472.953px;">
+<p>Panel digital interactivo, a través del cuál se les proyectará al alumnado el vídeo de YouTube seleccionado.  </p>
+<p><br />Material manipulativo. Plancha troquelada de monedas y billetes.</p>
+<p></p>
+</td>
+</tr>
+<tr style="height: 386.562px;">
+<td style="width: 27.6863%; height: 386.562px;">Trabajo manipulativo con monedas y billetes.</td>
+<td style="width: 25.7738%; height: 386.562px;">
+<p><strong>2.2.b.</strong> Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.</p>
+<p><strong>6.2.b.</strong> Analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal y gráfico a través de medios tradicionales o digitales.</p>
+</td>
+<td style="width: 11.0199%; height: 386.562px;">Individual.</td>
+<td style="width: 9.48216%; height: 386.562px;">Una sesión de 30 minutos. </td>
+<td style="width: 25.9454%; height: 386.562px;">Material manipulativo. Plancha troquelada de monedas y billetes de la editorial.<br /></td>
+</tr>
+<tr style="height: 866.516px;">
+<td style="width: 27.6863%; height: 866.516px;">
+<p> Trabajamos con folletos de supermercado: </p>
+<ul>
+<li>Alumnado debe elegir diferentes productos que puede comprar con X dinero.</li>
+<li>Alumnado elige 2, 3, 5 y 10 productos y debe calcular cuál es el precio total de cada una de esas compras (sumas). <br /></li>
+<li>Problemas sencillos en los que debe calcular el valor total de X Kg de varios productos, así como el total de varios kg de productos diferentes. </li>
+</ul>
+</td>
+<td style="width: 25.7738%; height: 866.516px;">
+<p><strong> 1.1.b.</strong> Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>
+<p><strong>5.1.b.</strong> Realizar conexiones entre los diferentes elementos matemáti- cos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.</p>
+<p><strong>5.2.b. </strong>Identificar e interpretar situaciones en contextos diversos, reconociendo las conexiones entre las matemáticas y la vida cotidiana, interpretando la información gráfica de diferentes medios y su interrelación con situaciones contextuales.</p>
+<p><strong>2.1.b.</strong> Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.</p>
+<p><strong>2.2.b. </strong>Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.<br /></p>
+</td>
+<td style="width: 11.0199%; height: 866.516px;">Individual. </td>
+<td style="width: 9.48216%; height: 866.516px;">2 sesiones de una hora.</td>
+<td style="width: 25.9454%; height: 866.516px;">
+<p> Folletos de supermercado y/o en su defecto fotocopias de los mismos para que todo el alumnado tenga los mismos productos y precios y, las actividades a realizar y resultado de las mismas sean comunes para todos. </p>
+<p><br />Papel y lápiz para realizar las operaciones aritméticas básicas necesarias. </p>
+<p></p>
+</td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="height: 37.7969px; width: 99.9075%;" colspan="5"><strong>Actividades de aplicación y producción: </strong></td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 27.6863%; height: 37.7969px;">
+<p>Mercadillo en clase: </p>
+<ul>
+<li>Usando los folletos trabajados con anterioridad, recortamos productos del mismo y estos son presentados ante el alumnado (de un producto en uno), diciendo su precio y ellos deben seleccionar, como mínimo, dos combinaciones de monedas y billetes diferentes para su pago.</li>
+<li>Compra de varios productos (practicamos la suma de cantidades enteras y decimales).</li>
+<li>Trabajamos “las vueltas”.      El “comprador” de la pareja elige uno /varios objetos del mercadillo de clase y paga al “vendedor” con una cantidad superior esperando su cambio (intercambian roles tras cada compra).</li>
+</ul>
+</td>
+<td style="width: 25.7738%; height: 37.7969px;">
+<p><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>
+<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.</p>
+<p><strong>8.1.b.</strong> Participar y colaborar activa y respetuosamente en el trabajo en equipo, comunicándose adecuadamente, respetando la diversidad del grupo y estableciendo relaciones saludables basadas en la igualdad y la resolución pacífica de conflictos, afianzando la autoconfianza para participar en situaciones de convivencia coeducativa.</p>
+</td>
+<td style="width: 11.0199%; height: 37.7969px;">
+<p>Individual.</p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br />Individual.</p>
+<p><br /></p>
+<p><br /></p>
+<p>Parejas / pequeños grupos.</p>
+</td>
+<td style="width: 9.48216%; height: 37.7969px;">4 sesiones de una hora.</td>
+<td style="width: 25.9454%; height: 37.7969px;">
+<p>Folletos de supermercado o, en su defecto, fotocopias de los mismos. </p>
+<p><br />Monedas y billetes manipulativos (material editorial). </p>
+<p><br />Papel y lápiz. </p>
+<p></p>
+</td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="height: 37.7969px; width: 99.9075%;" colspan="5"><strong>Actividades de síntesis / evaluación: </strong></td>
+</tr>
+<tr>
+<td style="width: 27.6863%;">
+<p>Actividades interactivas:</p>
+<ul>
+<li><a href="https://www.liveworksheets.com/worksheet/es/matematicas/947176#google_vignette" target="_blank" title="" rel="noopener">El dinero 4 de primaria (autocorregible).</a></li>
+<li>
+<p><a href="https://view.genially.com/6388b15feab99900180460bb" target="_blank" title="" rel="noopener">Nos vamos de compras.</a><br /></p>
+</li>
+</ul>
+</td>
+<td style="width: 25.7738%;">
+<p><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>
+<p><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</p>
+</td>
+<td style="width: 11.0199%;">
+<p>Individual.</p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p>Grupos coopera-tivos. </p>
+<p></p>
+</td>
+<td style="width: 9.48216%;">Una sesión de una hora. </td>
+<td style="width: 25.9454%;">Ordenadores portátiles del centro. </td>
+</tr>
+<tr>
+<td style="width: 27.6863%;">
+<p>Producto final:</p>
+<p><strong>¡Nos vamos de compras!. </strong></p>
+<p>Nuestra clase se convierte en nuestro municipio en miniatura y el alumnado deberá interpretar el plano de nuestra localidad y orientarse espacialmente para poder llegar al comercio y/o comercios en los que quiere realizar sus compras, poniendo en práctica los saberes trabajados a lo largo de esta SdA en las diferentes áreas implicadas en la misma.</p>
+<p></p>
+</td>
+<td style="width: 25.7738%;">
+<p><strong>2.1.b.</strong> Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.</p>
+<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.</p>
+<p><strong>7.1.b. </strong>Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.</p>
+<p><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</p>
+<p><strong>8.2.b. </strong>Participar en el reparto de tareas, asumiendo y respetando las responsabilidades individuales asignadas y empleando estrategias sencillas de trabajo en equipo dirigidas a la consecución de objetivos compartidos, desarrollando destrezas de escucha activa y una comunicación efectiva.</p>
+</td>
+<td style="width: 11.0199%;">
+<p>Grupo clase. </p>
+<p>Se dividirá al alumnado en grupos para que, mediante rotaciones de roles, todos puedan ser vendedores y comprado-</p>
+<p>res, además de superviso-</p>
+<p>res de recorrido y compras. </p>
+<p></p>
+</td>
+<td style="width: 9.48216%;">3 sesiones de una hora.</td>
+<td style="width: 25.9454%;">
+<p>Monedas y billetes manipulativos (material editorial). </p>
+<p><br />Planos realizados por el alumnado en conocimiento del medio natural, social y cultural  y educación artística para guiarse y orientarse en el espacio. </p>
+<p><br />Cartelería informativa sobre los comercios también realizada por el alumnado en educación artística. </p>
+<p>Productos varios disponibles en el centro y del propio alumnado, prestados para la realización de la tarea.</p>
+<p></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778271482526-blu6bozhs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.036%; height: 2393.77px;\">\n<tbody>\n<tr style=\"height: 95.3906px;\">\n<td style=\"width: 27.6863%; text-align: center; height: 95.3906px;\"><strong>ACTIVIDAD / TAREA</strong></td>\n<td style=\"width: 25.7738%; text-align: center; height: 95.3906px;\"><strong>CRITERIO DE EVALUACIÓN</strong><br /><strong>(Orden 30/5/23,</strong><br /><strong>Matemáticas 4º Ed.Primaria)</strong></td>\n<td style=\"width: 11.0199%; text-align: center; height: 95.3906px;\"><strong>AGRUPA-MIENTO</strong></td>\n<td style=\"width: 9.48216%; text-align: center; height: 95.3906px;\"><strong>TIEMPO APROX.</strong></td>\n<td style=\"width: 25.9454%; text-align: center; height: 95.3906px;\"><strong>HERRAMIENTA SUGERIDA PARA EL ALUMNADO</strong></td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"height: 37.7969px; width: 99.9075%;\" colspan=\"5\"><strong>Actividades de motivación/activación interactivas:</strong></td>\n</tr>\n<tr style=\"height: 383.359px;\">\n<td style=\"width: 27.6863%; height: 383.359px;\">\n<ul>\n<li>Trivial recordamos las monedas y billetes.</li>\n<li>BOOM Matemático. Las monedas.</li>\n</ul>\n</td>\n<td style=\"width: 25.7738%; height: 383.359px;\"><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.<br /><strong>7.1.b.</strong> Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.</td>\n<td style=\"width: 11.0199%; height: 383.359px;\">Individual.</td>\n<td style=\"width: 9.48216%; height: 383.359px;\">Una sesión de 30 minutos.</td>\n<td style=\"width: 25.9454%; height: 383.359px;\">Se les repartirá a cada alumno/a un ordenador portátil de los que disponemos en el centro, se les pedirá que entren en Google Classroom con su cuenta de correo colaborativa y que realicen estas dos actividades digitales interactivas (Genially).</td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"height: 37.7969px; width: 99.9075%;\" colspan=\"5\"><strong>Actividades de desarrollo de la SdA:</strong></td>\n</tr>\n<tr style=\"height: 472.953px;\">\n<td style=\"width: 27.6863%; height: 472.953px;\">\n<p>Vídeo Happy Learning. La historia del dinero. Datos interesantes que no conocías: </p>\n<p><a href=\"https://www.youtube.com/watch?v=VzBJ_FV6eoI\">https://www.youtube.com/watch?v=VzBJ_FV6eoI</a></p>\n<p></p>\n<p>Presentación del sistema monetario europeo y equivalencias entre ellos.</p>\n<p></p>\n</td>\n<td style=\"width: 25.7738%; height: 472.953px;\">\n<p><strong>6.1.b.</strong> Reconocer el lenguaje matemático sencillo e identificar y comprender mensajes presentes en la vida cotidiana en diferentes formatos, adquiriendo vocabulario específico básico, utilizando dicho lenguaje para expresar ideas matemáticas elementales de forma oral y escrita.</p>\n<p><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</p>\n</td>\n<td style=\"width: 11.0199%; height: 472.953px;\">Grupo clase. </td>\n<td style=\"width: 9.48216%; height: 472.953px;\">Una sesión de una hora.</td>\n<td style=\"width: 25.9454%; height: 472.953px;\">\n<p>Panel digital interactivo, a través del cuál se les proyectará al alumnado el vídeo de YouTube seleccionado.  </p>\n<p><br />Material manipulativo. Plancha troquelada de monedas y billetes.</p>\n<p></p>\n</td>\n</tr>\n<tr style=\"height: 386.562px;\">\n<td style=\"width: 27.6863%; height: 386.562px;\">Trabajo manipulativo con monedas y billetes.</td>\n<td style=\"width: 25.7738%; height: 386.562px;\">\n<p><strong>2.2.b.</strong> Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.</p>\n<p><strong>6.2.b.</strong> Analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal y gráfico a través de medios tradicionales o digitales.</p>\n</td>\n<td style=\"width: 11.0199%; height: 386.562px;\">Individual.</td>\n<td style=\"width: 9.48216%; height: 386.562px;\">Una sesión de 30 minutos. </td>\n<td style=\"width: 25.9454%; height: 386.562px;\">Material manipulativo. Plancha troquelada de monedas y billetes de la editorial.<br /></td>\n</tr>\n<tr style=\"height: 866.516px;\">\n<td style=\"width: 27.6863%; height: 866.516px;\">\n<p> Trabajamos con folletos de supermercado: </p>\n<ul>\n<li>Alumnado debe elegir diferentes productos que puede comprar con X dinero.</li>\n<li>Alumnado elige 2, 3, 5 y 10 productos y debe calcular cuál es el precio total de cada una de esas compras (sumas). <br /></li>\n<li>Problemas sencillos en los que debe calcular el valor total de X Kg de varios productos, así como el total de varios kg de productos diferentes. </li>\n</ul>\n</td>\n<td style=\"width: 25.7738%; height: 866.516px;\">\n<p><strong> 1.1.b.</strong> Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>\n<p><strong>5.1.b.</strong> Realizar conexiones entre los diferentes elementos matemáti- cos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.</p>\n<p><strong>5.2.b. </strong>Identificar e interpretar situaciones en contextos diversos, reconociendo las conexiones entre las matemáticas y la vida cotidiana, interpretando la información gráfica de diferentes medios y su interrelación con situaciones contextuales.</p>\n<p><strong>2.1.b.</strong> Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.</p>\n<p><strong>2.2.b. </strong>Obtener posibles soluciones de un problema siguiendo alguna estrategia conocida, manipulando, tanteando y realizando analogías.<br /></p>\n</td>\n<td style=\"width: 11.0199%; height: 866.516px;\">Individual. </td>\n<td style=\"width: 9.48216%; height: 866.516px;\">2 sesiones de una hora.</td>\n<td style=\"width: 25.9454%; height: 866.516px;\">\n<p> Folletos de supermercado y/o en su defecto fotocopias de los mismos para que todo el alumnado tenga los mismos productos y precios y, las actividades a realizar y resultado de las mismas sean comunes para todos. </p>\n<p><br />Papel y lápiz para realizar las operaciones aritméticas básicas necesarias. </p>\n<p></p>\n</td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"height: 37.7969px; width: 99.9075%;\" colspan=\"5\"><strong>Actividades de aplicación y producción: </strong></td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 27.6863%; height: 37.7969px;\">\n<p>Mercadillo en clase: </p>\n<ul>\n<li>Usando los folletos trabajados con anterioridad, recortamos productos del mismo y estos son presentados ante el alumnado (de un producto en uno), diciendo su precio y ellos deben seleccionar, como mínimo, dos combinaciones de monedas y billetes diferentes para su pago.</li>\n<li>Compra de varios productos (practicamos la suma de cantidades enteras y decimales).</li>\n<li>Trabajamos “las vueltas”.      El “comprador” de la pareja elige uno /varios objetos del mercadillo de clase y paga al “vendedor” con una cantidad superior esperando su cambio (intercambian roles tras cada compra).</li>\n</ul>\n</td>\n<td style=\"width: 25.7738%; height: 37.7969px;\">\n<p><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>\n<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.</p>\n<p><strong>8.1.b.</strong> Participar y colaborar activa y respetuosamente en el trabajo en equipo, comunicándose adecuadamente, respetando la diversidad del grupo y estableciendo relaciones saludables basadas en la igualdad y la resolución pacífica de conflictos, afianzando la autoconfianza para participar en situaciones de convivencia coeducativa.</p>\n</td>\n<td style=\"width: 11.0199%; height: 37.7969px;\">\n<p>Individual.</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br />Individual.</p>\n<p><br /></p>\n<p><br /></p>\n<p>Parejas / pequeños grupos.</p>\n</td>\n<td style=\"width: 9.48216%; height: 37.7969px;\">4 sesiones de una hora.</td>\n<td style=\"width: 25.9454%; height: 37.7969px;\">\n<p>Folletos de supermercado o, en su defecto, fotocopias de los mismos. </p>\n<p><br />Monedas y billetes manipulativos (material editorial). </p>\n<p><br />Papel y lápiz. </p>\n<p></p>\n</td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"height: 37.7969px; width: 99.9075%;\" colspan=\"5\"><strong>Actividades de síntesis / evaluación: </strong></td>\n</tr>\n<tr>\n<td style=\"width: 27.6863%;\">\n<p>Actividades interactivas:</p>\n<ul>\n<li><a href=\"https://www.liveworksheets.com/worksheet/es/matematicas/947176#google_vignette\" target=\"_blank\" title=\"\" rel=\"noopener\">El dinero 4 de primaria (autocorregible).</a></li>\n<li>\n<p><a href=\"https://view.genially.com/6388b15feab99900180460bb\" target=\"_blank\" title=\"\" rel=\"noopener\">Nos vamos de compras.</a><br /></p>\n</li>\n</ul>\n</td>\n<td style=\"width: 25.7738%;\">\n<p><strong>1.1.b. </strong>Reconocer e Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas, e interpretar mensajes verbales, escritos o visuales.</p>\n<p><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</p>\n</td>\n<td style=\"width: 11.0199%;\">\n<p>Individual.</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p>Grupos coopera-tivos. </p>\n<p></p>\n</td>\n<td style=\"width: 9.48216%;\">Una sesión de una hora. </td>\n<td style=\"width: 25.9454%;\">Ordenadores portátiles del centro. </td>\n</tr>\n<tr>\n<td style=\"width: 27.6863%;\">\n<p>Producto final:</p>\n<p><strong>¡Nos vamos de compras!. </strong></p>\n<p>Nuestra clase se convierte en nuestro municipio en miniatura y el alumnado deberá interpretar el plano de nuestra localidad y orientarse espacialmente para poder llegar al comercio y/o comercios en los que quiere realizar sus compras, poniendo en práctica los saberes trabajados a lo largo de esta SdA en las diferentes áreas implicadas en la misma.</p>\n<p></p>\n</td>\n<td style=\"width: 25.7738%;\">\n<p><strong>2.1.b.</strong> Comparar y emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución y tomando decisiones.</p>\n<p><strong>5.1.b. </strong>Realizar conexiones entre los diferentes elementos matemáticos, aplicando conocimientos y experiencias propias, resolviendo situaciones matemáticas en su contexto cotidiano.</p>\n<p><strong>7.1.b. </strong>Reconocer e identificar las emociones propias al abordar nuevos retos matemáticos, pidiendo ayuda solo cuando sea necesario y desarrollando así la autoconfianza, la perseverancia y el control de sus emociones.</p>\n<p><strong>7.2.b.</strong> Expresar y mostrar actitudes positivas y colaborativas ante nuevos retos matemáticos tales como el esfuerzo y la flexibilidad, valorando el error como una oportunidad de aprendizaje, superando la frustración y desarrollando una actitud participativa.</p>\n<p><strong>8.2.b. </strong>Participar en el reparto de tareas, asumiendo y respetando las responsabilidades individuales asignadas y empleando estrategias sencillas de trabajo en equipo dirigidas a la consecución de objetivos compartidos, desarrollando destrezas de escucha activa y una comunicación efectiva.</p>\n</td>\n<td style=\"width: 11.0199%;\">\n<p>Grupo clase. </p>\n<p>Se dividirá al alumnado en grupos para que, mediante rotaciones de roles, todos puedan ser vendedores y comprado-</p>\n<p>res, además de superviso-</p>\n<p>res de recorrido y compras. </p>\n<p></p>\n</td>\n<td style=\"width: 9.48216%;\">3 sesiones de una hora.</td>\n<td style=\"width: 25.9454%;\">\n<p>Monedas y billetes manipulativos (material editorial). </p>\n<p><br />Planos realizados por el alumnado en conocimiento del medio natural, social y cultural  y educación artística para guiarse y orientarse en el espacio. </p>\n<p><br />Cartelería informativa sobre los comercios también realizada por el alumnado en educación artística. </p>\n<p>Productos varios disponibles en el centro y del propio alumnado, prestados para la realización de la tarea.</p>\n<p></p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy7f55u-y4g94f0k6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación (Tarea 8.1)</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación (Tarea 8.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación (Tarea 8.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy7f55u-y4g94f0k6</odePageId>
+      <odeBlockId>block-1778273603161-tjuyfsdvh</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy7f55u-y4g94f0k6</odePageId>
+          <odeBlockId>block-1778273603161-tjuyfsdvh</odeBlockId>
+          <odeIdeviceId>idevice-1778273603160-bqzkf9klc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los dos instrumentos de evaluación que vamos a utilizar una vez trabajados los diferentes saberes en las diferentes sesiones de trabajo programadas, y que me van a permitir valorar los progresos alcanzados y detectar dificultades aún presentes, son:</p>
+<ul>
+<li>Cuestionarios, más concretamente, <a href="https://create.kahoot.it/share/monedas-y-billetes/c948a2d0-b760-412c-a643-c4c5aa4ec5bb" target="_blank" rel="noopener"><strong title="">Kahoot!</strong></a></li>
+<li><a href="https://www.canva.com/design/DAHIPjPggMM/C92fzcSPxg61A5wpSPG0OA/view?utm_content=DAHIPjPggMM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf95e227a48" target="_blank" rel="noopener"><strong title="">Diana de autoevaluación,</strong></a> que promueve la reflexión crítica del alumnado sobre los conocimientos adquiridos y el manejo de los mismos, e igualmente, me va a permitir como maestra comprobar si existe correlación entre los resultados que han obtenido cada uno de ellos en el Kahoot! y su autopercepción.<br /><br /></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778273603160-bqzkf9klc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los dos instrumentos de evaluación que vamos a utilizar una vez trabajados los diferentes saberes en las diferentes sesiones de trabajo programadas, y que me van a permitir valorar los progresos alcanzados y detectar dificultades aún presentes, son:</p>\n<ul>\n<li>Cuestionarios, más concretamente, <a href=\"https://create.kahoot.it/share/monedas-y-billetes/c948a2d0-b760-412c-a643-c4c5aa4ec5bb\" target=\"_blank\" rel=\"noopener\"><strong title=\"\">Kahoot!</strong></a></li>\n<li><a href=\"https://www.canva.com/design/DAHIPjPggMM/C92fzcSPxg61A5wpSPG0OA/view?utm_content=DAHIPjPggMM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf95e227a48\" target=\"_blank\" rel=\"noopener\"><strong title=\"\">Diana de autoevaluación,</strong></a> que promueve la reflexión crítica del alumnado sobre los conocimientos adquiridos y el manejo de los mismos, e igualmente, me va a permitir como maestra comprobar si existe correlación entre los resultados que han obtenido cada uno de ellos en el Kahoot! y su autopercepción.<br /><br /></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778329283283-rv9x6dr2g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778329283283-rv9x6dr2g</odePageId>
+      <odeBlockId>block-1778329649324-09271199f</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778329283283-rv9x6dr2g</odePageId>
+          <odeBlockId>block-1778329649324-09271199f</odeBlockId>
+          <odeIdeviceId>idevice-1778329649322-g9i7e86vz</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Producto final curso COMPETENCIA DIGITAL DOCENTE nivel B2</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">A lo largo de esta presentación desarrollo mi producto final para el curso de competencia digital docente nivel B2, en el que inserto la mayor parte de las actividades que han conformado las tareas de los diferentes módulos del mismo y que están enmarcadas dentro de la situación de aprendizaje elegida, que es "Nos vamos de compras" y cuyos destinatarios son los alumnos y alumnas de 4º de Educación Primaria. 
+A lo largo de este eXeLearning podemos encontrar: 
+- Una pequeña guía didáctica, en la que he relacionado las tareas con los criterios de evaluación (Orden 30 de mayo de 2023). 
+- Presentación y descripción del proyecto. 
+- Protección de datos personales y garantías de derechos digitales, donde se recoge un folleto informativo realizado en Canva sobre ciberseguridad. 
+- Descripción del producto final. 
+- Curación de contenidos, tanto del profesorado, como del alumnado, con dos enlaces que te llevan directamente hasta la información. 
+- Línea temporal de la SdA. 
+Criterios de evaluación asociados a las actividades. 
+- Instrumentos de evaluación seleccionados. 
+- Una última página de créditos, que recoge la misma información que encontramos en los metadatos. </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Encarnación Mª Guerrero Florido</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non derived work - non commercial 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
